@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sibawayh Arabic writing</title>
+<style>
+:root {
+  --bg: #fbfaf7; --card: #ffffff; --ink: #1d2327; --soft: #5c666d; --line: #e2ddd3;
+  --accent: #1f7a6c; --accent-ink: #ffffff;
+  --fix: #cdebe6; --error: #f8cfd2; --warn: #fbe0c4; --info: #e1e5ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15191c; --card: #1e2428; --ink: #e9ecee; --soft: #a2acb3; --line: #333c42;
+    --accent: #3fb3a1; --accent-ink: #0d1b19;
+    --fix: #1f4f48; --error: #6a2b31; --warn: #6a4a22; --info: #3a434a;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.6 system-ui, "Segoe UI", "Noto Sans", sans-serif; }
+main { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 1.6rem; margin: 0 0 8px; }
+h2 { font-size: 1rem; margin: 0 0 8px; color: var(--soft); font-weight: 600; }
+p { margin: 0 0 12px; }
+a { color: var(--accent); }
+.note { color: var(--soft); font-size: 0.95rem; }
+.tabs { display: flex; gap: 8px; margin: 16px 0 0; border-bottom: 1px solid var(--line); }
+.tabs button { border: 0; border-bottom: 3px solid transparent; border-radius: 0; background: none;
+  padding: 8px 4px; margin-right: 16px; color: var(--soft); font-weight: 600; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+@media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px;
+  min-width: 0; margin-top: 16px; }
+.grid .card { margin-top: 0; }
+.ar { direction: rtl; text-align: right; font-size: 1.15rem; line-height: 2;
+  font-family: "Noto Naskh Arabic", "Amiri", "Geeza Pro", "Segoe UI", Tahoma, serif; }
+textarea { width: 100%; min-height: 190px; resize: vertical; padding: 10px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+textarea.short { min-height: 110px; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 10px; }
+select, button { font: inherit; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); max-width: 100%; }
+button { cursor: pointer; }
+button.go { background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
+  font-weight: 600; padding: 8px 22px; }
+button:disabled { opacity: 0.55; cursor: wait; }
+.examples { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+.examples button { text-align: right; direction: rtl; font-size: 0.95rem; overflow: hidden;
+  text-overflow: ellipsis; white-space: nowrap; }
+.out { white-space: pre-wrap; overflow-wrap: anywhere; min-height: 3em; }
+mark { color: inherit; border-radius: 4px; padding: 1px 3px; }
+.fix { background: var(--fix); } .error { background: var(--error); }
+.warn { background: var(--warn); } .info { background: var(--info); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.85rem; margin-bottom: 8px; }
+.legend span { border-radius: 4px; padding: 0 8px; }
+.wide { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+th, td { text-align: start; padding: 6px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.w { direction: rtl; font-size: 1.1rem; white-space: nowrap; }
+.status { color: var(--soft); font-size: 0.95rem; }
+.bad { color: #c4313b; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sibawayh Arabic writing</h1>
+  <p>Try the <a href="https://github.com/anasAsh/Sibawayh">Sibawayh</a> skill for writing correct, natural
+    Modern Standard Arabic: have a model write with it, or run its rule-based checker on your own text.</p>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-write" aria-selected="true">Write with the skill</button>
+    <button role="tab" id="tab-check" aria-selected="false">Check a text</button>
+  </div>
+
+  <section id="write">
+    <div class="card">
+      <p class="note">An open model writes your text by the skill's method: it drafts with the skill's rules,
+        the checker runs on the draft in your browser, and the model reviews its draft against the findings
+        and the skill's checklist. The skill was measured with Claude; how much it helps these open models
+        has not been measured.</p>
+      <div id="signedout">
+        <p class="note">Sign in so the requests run on your Hugging Face account. <strong>You need a PRO
+          subscription or pre-paid inference credits:</strong> a free account has none, and the request will
+          be refused. One run makes two or three requests of a few thousand words each.</p>
+        <button id="signin" class="go">Sign in with Hugging Face</button>
+      </div>
+      <div id="signedin" hidden>
+        <h2><label for="ask">Your request</label></h2>
+        <textarea id="ask" class="short" dir="auto"
+          placeholder="اكتب رسالة اعتذار عن حضور اجتماع الغد"></textarea>
+        <div class="row">
+          <button id="write-go" class="go" disabled>Loading…</button>
+          <label>Model <select id="model"></select></label>
+          <label><input type="checkbox" id="plain" checked> Also show the plain answer</label>
+        </div>
+        <div class="examples" id="asks"></div>
+        <div class="row status">
+          <span id="who"></span><button id="signout">Sign out</button>
+        </div>
+      </div>
+      <p id="status" class="status" style="margin:10px 0 0"></p>
+    </div>
+    <div class="grid" id="answers" hidden>
+      <div class="card">
+        <h2>With the skill <span id="skill-count"></span></h2>
+        <div id="skill-out" class="ar out"></div>
+      </div>
+      <div class="card" id="plain-card">
+        <h2>Plain answer, same model <span id="plain-count"></span></h2>
+        <div id="plain-out" class="ar out"></div>
+      </div>
+    </div>
+    <p class="note" id="answers-note" hidden style="margin-top:12px">Highlights are what the checker still
+      finds in each answer. It misses most grammar errors, so a clean answer is not proof of a correct one.</p>
+  </section>
+
+  <section id="check" hidden>
+    <p class="note" style="margin-top:16px">The checker runs fixed rules, not a language model, and it is
+      built to stay quiet when unsure: it misses errors rather than flag correct text. Only the safe fixes
+      are applied automatically; errors and warnings are for you to decide. It runs in your browser, so your
+      text is not sent anywhere.</p>
+    <div class="grid">
+      <div class="card">
+        <h2><label for="text">Arabic text</label></h2>
+        <textarea id="text" class="ar" placeholder="اكتب النص هنا"></textarea>
+        <div class="row">
+          <button id="go" class="go" disabled>Loading…</button>
+          <label>Digits
+            <select id="digits">
+              <option value="auto">auto (follow the text)</option>
+              <option value="western">western (123)</option>
+              <option value="arabic">Arabic (١٢٣)</option>
+            </select>
+          </label>
+        </div>
+        <div class="examples" id="examples"></div>
+      </div>
+      <div class="card">
+        <h2 id="summary">Findings in the text</h2>
+        <div class="legend">
+          <span class="fix">safe fix</span><span class="error">error</span>
+          <span class="warn">warning</span><span class="info">note</span>
+        </div>
+        <div id="marked" class="ar out"></div>
+        <h2 style="margin-top:14px">With the safe fixes applied</h2>
+        <div id="fixed" class="ar out"></div>
+      </div>
+    </div>
+    <div class="card wide" id="found" hidden>
+      <table>
+        <thead><tr><th>Line:col</th><th>Kind</th><th>Rule</th><th>Text</th><th>Suggestion</th><th>Message</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+<script type="module">
+const EXAMPLES = [
+  "ان الطلاب ذهبو الى المدرسه , و لم يحضرون الدرس. انشاء الله سنقوم بعمل اجتماع غدا.",
+  "لقد قام الفريق بعمل دراسة شاملة , وتم مناقشة النتائج من قبل اللجنه.",
+  "اجتمع المدير مع الموظفين لمناقشة خطة العام القادم، ثم وزّع المهام عليهم.",
+];
+const ASKS = [
+  "اكتب رسالة بريد إلكتروني أعتذر فيها لعميل عن تأخر شحنته ثلاثة أيام.",
+  "Write a short LinkedIn post in Arabic announcing that our team shipped 12 new features this quarter.",
+  "اشرح لطالب في المرحلة الثانوية ما هي واجهة برمجة التطبيقات، في فقرتين.",
+];
+// Open models served by Hugging Face Inference Providers. None was part of
+// the skill's evaluation.
+const MODELS = [
+  "openai/gpt-oss-120b",
+  "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "deepseek-ai/DeepSeek-V3.2",
+  "moonshotai/Kimi-K3",
+  "zai-org/GLM-5.3",
+  "meta-llama/Llama-3.3-70B-Instruct",
+];
+const API = "https://router.huggingface.co/v1/chat/completions";
+const HUB = "https://cdn.jsdelivr.net/npm/@huggingface/hub@2.11.2/+esm";
+// The model has no shell and no files, so the page plays the checker's part.
+const SESSION = `
+
+---
+
+# This session
+
+You have no shell and cannot open files. The references you need are included above. Do not try to run the checker: the page runs it for you. Reply with your draft as the complete answer. You will then receive the checker's findings and return the final text.`;
+const REVISE = (findings) => `The checker's safe fixes are already applied to your draft above. Remaining findings (line:col, severity, rule, message → suggestion):
+
+${findings || "no findings"}
+
+Now do steps 3 to 5 of the workflow: act on the findings, go through the self-review checklist in order, and reply with the final text only. Do not list what you changed.`;
+
+const $ = (id) => document.getElementById(id);
+let run = null, skill = null, auth = null;
+
+function el(tag, text, cls) {
+  const e = document.createElement(tag);
+  if (text !== undefined) e.textContent = text;
+  if (cls) e.className = cls;
+  return e;
+}
+
+function marks(target, pieces) {
+  target.replaceChildren(...pieces.map(([text, kind]) =>
+    kind ? el("mark", text, kind) : document.createTextNode(text)));
+}
+
+function count(rows) {
+  const notes = rows.filter((r) => r.severity === "info").length;
+  const n = rows.length - notes;
+  return rows.length === 0 ? "No findings"
+    : n + (n === 1 ? " finding" : " findings") + (notes ? " and " + notes + (notes === 1 ? " note" : " notes") : "");
+}
+
+// --- Check a text ---
+
+function show(result) {
+  marks($("marked"), result.pieces);
+  $("fixed").textContent = result.fixed;
+  $("rows").replaceChildren(...result.rows.map((r) => {
+    const tr = el("tr");
+    tr.append(el("td", r.at), el("td", r.kind), el("td", r.rule), el("td", r.text, "w"),
+              el("td", r.suggestion, "w"), el("td", r.message));
+    tr.lastChild.dir = "ltr";
+    return tr;
+  }));
+  $("found").hidden = result.rows.length === 0;
+  $("summary").textContent = count(result.rows);
+}
+
+function check() {
+  const text = $("text").value;
+  if (!run || !text.trim()) return;
+  show(JSON.parse(run(text, $("digits").value)));
+}
+
+for (const text of EXAMPLES) {
+  const b = el("button", text);
+  b.onclick = () => { $("text").value = text; check(); };
+  $("examples").append(b);
+}
+$("go").onclick = check;
+
+// --- Tabs ---
+
+function tab(name) {
+  for (const t of ["write", "check"]) {
+    $(t).hidden = t !== name;
+    $("tab-" + t).setAttribute("aria-selected", String(t === name));
+  }
+}
+$("tab-write").onclick = () => tab("write");
+$("tab-check").onclick = () => tab("check");
+
+// --- Sign in ---
+
+function signedIn(result) {
+  auth = result;
+  $("signedout").hidden = Boolean(auth);
+  $("signedin").hidden = !auth;
+  if (auth) $("who").textContent = "Signed in as " + (auth.userInfo?.preferred_username || auth.userInfo?.name || "you");
+}
+
+function signOut(message) {
+  localStorage.removeItem("oauth");
+  signedIn(null);
+  $("status").textContent = message || "";
+}
+
+async function signIn() {
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem("oauth")); } catch { /* not signed in */ }
+  if (saved && new Date(saved.accessTokenExpiresAt) > new Date()) return signedIn(saved);
+  localStorage.removeItem("oauth");
+  try {
+    const hub = await import(HUB);
+    const result = await hub.oauthHandleRedirectIfPresent();
+    if (result) {
+      localStorage.setItem("oauth", JSON.stringify(result));
+      history.replaceState(null, "", location.pathname);
+      return signedIn(result);
+    }
+    $("signin").onclick = async () => {
+      const url = await hub.oauthLoginUrl({ scopes: "openid profile inference-api" });
+      // Inside the Space's frame on huggingface.co the sign-in page must
+      // open in a new tab; the page then continues there.
+      if (window.self !== window.top) window.open(url, "_blank");
+      else location.href = url;
+    };
+  } catch (e) {
+    console.error(e);
+    $("signin").onclick = () => { $("status").textContent = "Sign-in is only available on the Hugging Face Space."; };
+  }
+}
+$("signout").onclick = () => signOut();
+
+// --- Write with the skill ---
+
+async function chat(messages) {
+  const r = await fetch(API, {
+    method: "POST",
+    headers: { "Authorization": "Bearer " + auth.accessToken, "Content-Type": "application/json" },
+    body: JSON.stringify({ model: $("model").value, messages, max_tokens: 4000 }),
+  });
+  if (r.status === 401) {
+    signOut("Your sign-in has expired. Sign in again.");
+    throw new Error("signed out");
+  }
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok) {
+    const why = body.error?.message || body.error || r.statusText;
+    throw new Error(r.status === 402 ? "Your Hugging Face inference credits are used up. (" + why + ")"
+      : "The model request failed: " + (typeof why === "string" ? why : JSON.stringify(why)));
+  }
+  // Some models put their reasoning in the answer between think tags.
+  return (body.choices?.[0]?.message?.content || "").replace(/<think>[\s\S]*?<\/think>/g, "").trim();
+}
+
+function findings(rows) {
+  return rows.filter((r) => r.severity !== "fix").map((r) =>
+    `${r.at}  ${r.severity.toUpperCase()}  ${r.rule}  ${r.message}` + (r.suggestion ? `  → ${r.suggestion}` : "")
+  ).join("\n");
+}
+
+function answer(target, counter, text) {
+  const result = JSON.parse(run(text, "auto"));
+  marks(target, result.pieces);
+  counter.textContent = "· " + count(result.rows).toLowerCase();
+}
+
+async function write() {
+  const ask = $("ask").value.trim();
+  if (!ask || !run || !skill || !auth) return;
+  const status = $("status"), go = $("write-go");
+  go.disabled = true;
+  status.className = "status";
+  $("answers").hidden = $("answers-note").hidden = false;
+  $("plain-card").hidden = !$("plain").checked;
+  for (const id of ["skill-out", "plain-out", "skill-count", "plain-count"]) $(id).textContent = "";
+  try {
+    const system = { role: "system", content: skill + SESSION };
+    const user = { role: "user", content: ask };
+    status.textContent = "Step 1 of 3: the model is writing its draft…";
+    const plain = $("plain").checked
+      ? chat([user]).then((text) => answer($("plain-out"), $("plain-count"), text)) : null;
+    plain?.catch(() => {});
+    const draft = JSON.parse(run(await chat([system, user]), "auto")).fixed;
+    if (!draft) throw new Error("The model returned an empty draft. Try again or pick another model.");
+    $("skill-out").textContent = draft;
+    $("skill-count").textContent = "· draft";
+    status.textContent = "Step 2 of 3: the checker is reading the draft…";
+    const found = findings(JSON.parse(run(draft, "auto")).rows);
+    status.textContent = "Step 3 of 3: the model is reviewing its draft against the findings and the checklist…";
+    const final = await chat([system, user, { role: "assistant", content: draft },
+                              { role: "user", content: REVISE(found) }]);
+    answer($("skill-out"), $("skill-count"), JSON.parse(run(final || draft, "auto")).fixed);
+    if (plain) { status.textContent = "Waiting for the plain answer…"; await plain; }
+    status.textContent = "Done.";
+  } catch (e) {
+    status.textContent = e.message;
+    status.className = "status bad";
+  } finally {
+    go.disabled = false;
+  }
+}
+
+for (const m of MODELS) $("model").append(el("option", m));
+for (const text of ASKS) {
+  const b = el("button", text);
+  b.dir = "auto";
+  b.style.textAlign = "start";
+  b.onclick = () => { $("ask").value = text; };
+  $("asks").append(b);
+}
+$("write-go").onclick = write;
+
+// --- Load ---
+
+signIn();
+(async () => {
+  try {
+    const py = await loadPyodide();
+    const [zip, code, text] = await Promise.all([
+      fetch("checker.zip").then((r) => r.arrayBuffer()),
+      fetch("checker.py").then((r) => r.text()),
+      fetch("skill.md").then((r) => r.text()),
+    ]);
+    py.unpackArchive(zip, "zip");
+    py.FS.writeFile("checker.py", code);
+    run = py.pyimport("checker").run;
+    skill = text;
+    $("go").textContent = "Check";
+    $("write-go").textContent = "Write";
+    $("go").disabled = $("write-go").disabled = false;
+    check();
+  } catch (e) {
+    $("go").textContent = $("write-go").textContent = "Could not load the checker";
+    console.error(e);
+  }
+})();
+</script>
+</body>
+</html>

@@ -11,3 +11,9 @@ evals/outputs-pilot/
 evals/judge/
 evals/judge-key.csv
 evals/judge-scores.csv
+hf/sibawayh-space/checker.zip
+hf/sibawayh-space/skill.md
+hf/sibawayh-space/LICENSE
+model/.venv/
+model/camel_data/
+model/out/
