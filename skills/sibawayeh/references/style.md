@@ -108,6 +108,22 @@ English idioms translated word for word. Found in AI-written Arabic during the 5
 
 The checker's `calque` rule flags the first rows of this table (and جعل … ممكنًا، تُدلي بصوت لصالح); the rest need your own reading.
 
+### 4.2 Fixed pairings (collocations)
+
+Some words go together by convention. Another pairing can be grammatical and still not be the one print uses; most slips copy an English pairing word for word. For every set phrase and term of art, ask whether this is the pairing a reader has seen in print.
+
+| ✗ pairing | ✓ the one in print |
+|---|---|
+| ✗ خطأ طباعي | ✓ خطأ مطبعي |
+| ✗ أمطار ثقيلة ("heavy rain") | ✓ أمطار غزيرة |
+| ✗ ضباب ثقيل / ثلوج ثقيلة / حركة مرور ثقيلة | ✓ ضباب كثيف / ثلوج كثيفة / حركة مرور كثيفة |
+| ✗ مدخّن ثقيل ("heavy smoker") | ✓ مدخّن شره |
+| ✗ أخذ حمامًا ("took a bath") | ✓ استحمّ |
+| ✗ أعطى محاضرة ("gave a lecture") | ✓ ألقى محاضرة |
+| ✗ يلعب الرياضة ("plays sports") | ✓ يمارس الرياضة |
+
+The checker's `collocation` rule flags the rows down to استحمّ, from `scripts/data/collocations.tsv`. The last two are left to you: edited text also has إعطاء محاضرة, and تلعب الرياضة دورًا is correct. The list is short and only holds pairings someone has seen go wrong, so it cannot replace the question above.
+
 ## 5. Register
 
 - **Default: semi-formal MSA** (فصحى معاصرة): correct grammar, modern vocabulary, short sentences, no ornament. The register of good tech journalism and Arabic product docs.

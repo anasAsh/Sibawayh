@@ -50,10 +50,12 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", required=True, choices=["baseline", "skill"])
     ap.add_argument("--only")
+    ap.add_argument("--prompts", default="prompts.tsv",
+                    help="prompt file in evals/ (prompts-collocation.tsv for the pairing set)")
     a = ap.parse_args(argv)
     c.refuse_if_globally_installed()
 
-    prompts = c.read_tsv(os.path.join(c.HERE, "prompts.tsv"))
+    prompts = c.read_tsv(os.path.join(c.HERE, a.prompts))
     if a.only:
         prompts = [p for p in prompts if p["id"] == a.only]
         if not prompts:

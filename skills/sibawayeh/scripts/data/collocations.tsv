@@ -1,0 +1,30 @@
+# source: references/style.md §4.2
+# Fixed pairings (collocations): the "wrong" pairing is grammatical, but
+# print uses the "right" one. Most are English pairings translated word for
+# word (heavy rain, give a lecture). Matched as whole phrases; each word may
+# carry و/ف, ب/ل/ك and ال, and the suggestion keeps them. Inflected and
+# accusative forms are listed explicitly. Only pairings that are wrong in
+# every context and absent from edited text. Not listed: أعطى خطابًا (خطاب is
+# also a letter one hands over), أخذ الامتحان (the exam took an hour), تلعب
+# الرياضة (… دورًا: sport plays a role), and أعطى محاضرة, which a featured
+# Wikipedia article uses; style.md §4.2 still prefers ألقى محاضرة.
+# Check new rows with: python3 evals/build_collocations.py --verify DIR
+wrong	right	note
+خطأ طباعي	خطأ مطبعي	a misprint is مطبعي
+خطأ طباعيا	خطأ مطبعيًا	a misprint is مطبعي
+أخطاء طباعية	أخطاء مطبعية	a misprint is مطبعي
+مطر ثقيل	مطر غزير	"heavy rain"
+مطرا ثقيلا	مطرًا غزيرًا	"heavy rain"
+أمطار ثقيلة	أمطار غزيرة	"heavy rain"
+أمطارا ثقيلة	أمطارًا غزيرة	"heavy rain"
+ضباب ثقيل	ضباب كثيف	"heavy fog"
+ضبابا ثقيلا	ضبابًا كثيفًا	"heavy fog"
+ثلوج ثقيلة	ثلوج كثيفة	"heavy snow"
+ثلوجا ثقيلة	ثلوجًا كثيفة	"heavy snow"
+حركة مرور ثقيلة	حركة مرور كثيفة	"heavy traffic"
+مدخن ثقيل	مدخن شره	"heavy smoker"
+مدخنا ثقيلا	مدخنًا شرهًا	"heavy smoker"
+أخذ حماما	استحمّ	"took a bath"
+يأخذ حماما	يستحمّ	"takes a bath"
+أخذ دشا	استحمّ	"took a shower"
+يأخذ دشا	يستحمّ	"takes a shower"

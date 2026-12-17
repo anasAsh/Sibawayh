@@ -50,7 +50,7 @@ Brief rules; details and examples live in the references.
    - `error`: almost always wrong. Fix it unless it is clearly a false positive in context (a quote, a name, an approved form).
    - `warn`: likely wrong or unnatural. Decide each one: fix it, or leave it if it is right in context.
    - `info`: a hint (for example translationese density). Consider it; no change is required.
-   - **If the user asked for dialect:** keep only the `fix` results and the `digit-mix` and `rtl-line-start` findings. Ignore `dialect-word`, hamza (`hamza-wasl`, `hamza-missing`), `misspelling`, `tanween-alif`, `merged-particle`, `alif-fariqa` and grammar findings (`sawfa-lan`, `jussive-nun`, `relative-after-indefinite`, `number-gender`, `compound-number`), and in step 4 apply only checklist item 7.
+   - **If the user asked for dialect:** keep only the `fix` results and the `digit-mix` and `rtl-line-start` findings. Ignore `dialect-word`, `collocation`, hamza (`hamza-wasl`, `hamza-missing`), `misspelling`, `tanween-alif`, `merged-particle`, `alif-fariqa` and grammar findings (`sawfa-lan`, `jussive-nun`, `relative-after-indefinite`, `number-gender`, `compound-number`), and in step 4 apply only checklist item 7.
    - The checker skips code, URLs, emails, paths, ﴿…﴾ and YAML front matter. To exclude other text, wrap it in `<!-- arabic-check: off -->` and `<!-- arabic-check: on -->`.
 4. **Self-review** with the checklist below, in priority order. The checker cannot see most grammar errors, so do this even when it reports `no findings`.
 5. **Output** the final text only. Do not show the checker output or a list of corrections unless the user asked for a review.
@@ -67,7 +67,7 @@ Go through these in order. Change only what is wrong; do not rewrite text that i
 2. **Numbers:** every number + counted noun: gender reversal for 3–10, singular accusative after 11–99, genitive singular after 100 and 1000, and ordinals. Check against `references/grammar.md`.
 3. **Visible endings:** ـون/ـين and ـان/ـين by position; ن dropped after أن/لن/لم/كي and in idafa; the weak letter dropped after لم and لا الناهية; the accusative alif where required, and absent on diptotes.
 4. **إنّ vs أنّ**, idafa without ال on the first term, no الذي/التي after an indefinite noun, فاء in conditional answers, never سوف before لن (لن alone negates the future).
-5. **Translationese:** density, stock paragraph openers, and English idioms translated word for word (`references/style.md` §4.1). In posts and translations, read each sentence and ask whether an Arabic writer would put it that way; rephrase any that follow an English idiom (✗ يصنع الفرق، ✗ جعلوا الحفل ممكنًا، ✗ يضع … تحت الضغط).
+5. **Translationese and word pairings:** density, stock paragraph openers, and English idioms translated word for word (`references/style.md` §4.1). In posts and translations, read each sentence and ask whether an Arabic writer would put it that way; rephrase any that follow an English idiom (✗ يصنع الفرق، ✗ جعلوا الحفل ممكنًا، ✗ يضع … تحت الضغط). For every set phrase and term of art, ask whether this is the pairing found in print, not only a grammatical one (✗ خطأ طباعي ✓ خطأ مطبعي، ✗ أمطار ثقيلة ✓ أمطار غزيرة; §4.2). The checker knows only a short list of these, so the reading is yours.
 6. **Register and language mixing:** no English word or acronym outside parentheses or code (after its first use, the Arabic term alone), no English sentences or notes, no dialect words.
 7. **Formatting:** RTL-safe line starts, one digit system, consistent spelling conventions.
 

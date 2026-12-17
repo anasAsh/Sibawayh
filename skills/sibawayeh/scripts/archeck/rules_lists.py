@@ -5,6 +5,7 @@ word stripped of و/ف, ب/ل/ك/لل and ال) equals the entry. Stripped stems
 than 3 letters are not looked up, so وفى or واو never match فى or او.
 hamza-missing and dialect-word match whole words only. Entries
 with a space are matched as phrases. The suggestion keeps the word's prefixes.
+collocation matches phrases whose words may each carry those prefixes.
 """
 import re
 from functools import lru_cache
@@ -204,5 +205,40 @@ def dialect_word(text, masked, opts):
     return [f for f in found if "\u0651" not in masked[f.start:f.end]]
 
 
+# و/ف, then ب/ل/ك, then ال (لل = لـ + الـ), as in text.stem_candidates.
+_PROCLITIC = "((?:[وف])?(?:[بك]?ال|لل|[بلك])?)"
+
+
+@lru_cache(maxsize=None)
+def _collocations() -> Tuple[Tuple[Pattern, Tuple[str, ...], str, str], ...]:
+    out = []
+    for row in load_tsv("collocations.tsv"):
+        wrong = _DIAC_RE.sub("", row["wrong"]).split()
+        body = r"\s+".join(
+            _PROCLITIC + "".join(re.escape(ch) + "[" + _DIAC + "]*" for ch in w)
+            for w in wrong)
+        pattern = re.compile("(?<!" + _EDGE + ")" + body + "(?!" + _EDGE + ")")
+        out.append((pattern, tuple(row["right"].split()), row["right"], row.get("note", "")))
+    return tuple(out)
+
+
+def collocation(text, masked, opts):
+    """A grammatical pairing that print does not use: خطأ طباعي -> خطأ مطبعي،
+    الأمطار الثقيلة -> الأمطار الغزيرة. The suggestion keeps each word's
+    prefixes when both pairings have the same number of words."""
+    out = []
+    for pattern, right, whole, note in _collocations():
+        for m in pattern.finditer(masked):
+            prefixes = m.groups()
+            if len(right) == len(prefixes):
+                suggestion = " ".join(p + w for p, w in zip(prefixes, right))
+            else:
+                suggestion = prefixes[0] + whole if set(prefixes[0]) <= set("وف") else whole
+            msg = "Unusual pairing: print uses " + whole + (" (" + note + ")" if note else "")
+            out.append(Finding(m.start(), m.end(), "warn", "collocation", msg,
+                               suggestion=suggestion))
+    return out
+
+
 RULES = [misspelling, hamza_wasl, hamza_missing, taa_haa, alif_maqsura, alif_fariqa,
-         merged_particle, dialect_word]
+         merged_particle, dialect_word, collocation]

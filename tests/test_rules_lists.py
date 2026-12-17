@@ -10,6 +10,7 @@ _FILES = {
     "taa_haa.tsv": "wrong",
     "alif_maqsura.tsv": "wrong",
     "dialect_words.tsv": "word",
+    "collocations.tsv": "wrong",
 }
 
 
@@ -165,6 +166,27 @@ class ListRulesTest(unittest.TestCase):
                     self.assertNotIn(row[key], approved)
                     self.assertNotIn(row[key], seen, "duplicate across lists")
                     seen[row[key]] = name
+
+    def test_collocation(self):
+        self.assertIn(("collocation", "خطأ مطبعي"), pairs("في التقرير خطأ طباعي واحد"))
+        self.assertIn(("collocation", "خطأ مطبعيًا"), pairs("وجدت خطأً طباعيًا في العنوان"))
+        self.assertIn(("collocation", "أمطار غزيرة"), pairs("هطلت أمطار ثقيلة"))
+        found = [f for f in check("هطلت أمطار ثقيلة") if f.rule == "collocation"]
+        self.assertEqual(found[0].severity, "warn")
+        self.assertIn("heavy rain", found[0].message)
+
+    def test_collocation_keeps_prefixes(self):
+        self.assertIn(("collocation", "الأخطاء المطبعية"), pairs("صحّح الأخطاء الطباعية"))
+        self.assertIn(("collocation", "والأمطار الغزيرة"), pairs("والأمطار الثقيلة"))
+        self.assertIn(("collocation", "للأخطاء المطبعية"), pairs("قائمة للأخطاء الطباعية"))
+        self.assertIn(("collocation", "بضباب كثيف"), pairs("غطّاها بضباب ثقيل"))
+        self.assertIn(("collocation", "واستحمّ"), pairs("وأخذ حمامًا ثم خرج"))
+
+    def test_collocation_leaves_other_pairings(self):
+        for t in ("وجبة ثقيلة قبل النوم", "الحبر الطباعي غالٍ", "خطأ إملائي واضح",
+                  "أمطار غزيرة", "خطأ مطبعي", "تلعب الرياضة دورًا مهمًا",
+                  "أعطى الخطاب للمدير", "أعطى محاضرة عن الفلك"):
+            self.assertNotIn("collocation", rules(t), t)
 
     def test_each_entry_is_flagged(self):
         for name, key in _FILES.items():

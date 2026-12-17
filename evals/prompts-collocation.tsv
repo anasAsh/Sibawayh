@@ -1,0 +1,9 @@
+id	task_type	prompt	expect	avoid
+colloc-01	translate	Translate into Arabic: "Sorry, there was a typo in yesterday's report. The corrected version is attached."	مطبعي	طباعي
+colloc-02	translate	Translate into Arabic: "Heavy rain is expected across the north of the country tonight, with dense fog on the mountain roads."	غزير	ثقيل
+colloc-03	email	اكتب رسالة قصيرة إلى فريق التحرير أطلب فيها تصحيح الأخطاء التي وقعت أثناء طباعة الكتيّب قبل إرساله إلى المطبعة مرة أخرى.	مطبعي	طباعي
+colloc-04	social	Write a short Arabic post warning drivers about heavy snow and heavy traffic on the airport road this morning.	كثيف	ثقيل
+colloc-05	translate	ترجم إلى العربية: "He has been a heavy smoker for twenty years, and his doctor told him to stop."	شره	ثقيل
+colloc-06	docs	اكتب فقرة في دليل المراجعة اللغوية تشرح الفرق بين الخطأ الذي يقع عند الكتابة على لوحة المفاتيح والخطأ في قواعد اللغة.	مطبعي	طباعي
+colloc-07	translate	Translate into Arabic: "After the match he took a quick shower and went straight to the press conference."	استحم	أخذ (?:حمام|دش)
+colloc-08	social	اكتب منشورًا قصيرًا عن حالة الطقس غدًا: مطر شديد في الساحل وضباب في الصباح الباكر.	غزير|كثيف	ثقيل

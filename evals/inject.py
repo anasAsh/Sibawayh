@@ -19,6 +19,7 @@ sys.path.insert(0, _HERE)
 from corpus_check import files  # noqa: E402
 
 sys.path.insert(0, os.path.join(os.path.dirname(_HERE), "skills", "sibawayeh", "scripts"))
+from archeck.data import load_tsv  # noqa: E402
 from archeck.engine import check, fix_text  # noqa: E402
 from archeck.text import mask  # noqa: E402
 
@@ -64,6 +65,20 @@ CORRUPTORS = [
     Corruptor("common-misspelling", re.compile(NB + "(هذا|لكن|ذلك)" + NA),
               lambda m: {"هذا": "هاذا", "لكن": "لاكن", "ذلك": "ذالك"}[m.group()]),
 ]
+
+
+def _collocation() -> Corruptor:
+    """A pairing from collocations.tsv swapped for its wrong counterpart
+    (أمطار غزيرة -> أمطار ثقيلة). Clean text holds few of them, so expect
+    far fewer than --sites."""
+    diac = re.compile("[ً-ٰٟ]")
+    swap = {diac.sub("", r["right"]): r["wrong"] for r in load_tsv("collocations.tsv")
+            if " " in r["right"]}
+    pattern = re.compile(NB + "(?:" + "|".join(map(re.escape, swap)) + ")" + NA)
+    return Corruptor("collocation", pattern, lambda m: swap[m.group()])
+
+
+CORRUPTORS.append(_collocation())
 
 
 class Site(NamedTuple):
