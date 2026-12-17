@@ -256,6 +256,8 @@ The harness in [`evals/`](evals/README.md) answers 100 realistic prompts with an
 
 An AI judge is not a native reader, so a human-scored round is still to come. [How Sibawayh is tested](https://anasash.github.io/Sibawayh/) describes every test in plain language ([بالعربية](https://anasash.github.io/Sibawayh/ar/)). All 100 requests, both answers to each and the judge's counts are on the [full results page](https://anasash.github.io/Sibawayh/results/) ([بالعربية](https://anasash.github.io/Sibawayh/ar/results/)); the raw files are in [`evals/results/`](evals/results/).
 
+The same data is a dataset on Hugging Face, under CC BY 4.0: [anasmee/sibawayh-arabic-writing-eval](https://huggingface.co/datasets/anasmee/sibawayh-arabic-writing-eval).
+
 **Classical register** (new in 0.4.0, lightly tested; see [`evals/classical.md`](evals/classical.md)): on 20 requests for classical or elevated literary Arabic, the judge preferred the skill's answer to the no-skill answer in 17–19 of 20 pairs, and to release 0.3.0's answer in 12 of 20. It found no classical wording leaking into everyday answers. This is a small trial judged by an AI model, and it is separate from the −96% figure above.
 
 **The checker against human corrections** ([`evals/benchmarks.md`](evals/benchmarks.md)): on two public corpora that people corrected word by word, it catches **52%** of all errors in student essays (ZAEBUC) and **41%** in native-speaker comments (QALB), up from 23% and 20% in release 0.1.2. For hamza it catches 68% and 59%; for و written apart from its word, 98% and 86%. Every flag on a word the annotators left unchanged was a real error they missed, or (in ZAEBUC) a Latin comma they chose to keep.

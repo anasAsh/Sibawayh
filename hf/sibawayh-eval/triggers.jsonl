@@ -1,0 +1,20 @@
+{"id": "t01", "prompt": "اكتب لي رسالة اعتذار لمعلم ابني لأنه تأخر عن الحصة اليوم.", "expected": "load"}
+{"id": "t02", "prompt": "لخّص لي هذه الفقرة في ثلاث جمل: التعلم الآلي فرع من الذكاء الاصطناعي يمكّن الأنظمة من التعلم من البيانات دون برمجة صريحة.", "expected": "load"}
+{"id": "t03", "prompt": "صحّح الأخطاء الإملائية والنحوية في هذه الجملة: ذهبنا الى المدرسه وقابلنا المدرسين الذين لم يكونوا موجودين.", "expected": "load"}
+{"id": "t04", "prompt": "اكتب منشورًا قصيرًا عن أهمية القراءة للأطفال.", "expected": "load"}
+{"id": "t05", "prompt": "ما الفرق بين الهمزة المتوسطة والهمزة المتطرفة في الكتابة؟ اشرح مع أمثلة.", "expected": "load"}
+{"id": "t06", "prompt": "اكتب وصفًا لمنتج حقيبة ظهر مقاومة للماء لمتجر إلكتروني.", "expected": "load"}
+{"id": "t07", "prompt": "Write a short product announcement in Arabic for our new note-taking app.", "expected": "load"}
+{"id": "t08", "prompt": "Translate this sentence into Arabic: \"The meeting has been postponed until further notice.\"", "expected": "load"}
+{"id": "t09", "prompt": "Please draft a polite email in Arabic asking my landlord to repair the heater.", "expected": "load"}
+{"id": "t10", "prompt": "Can you explain recursion to me in Arabic, in two short paragraphs?", "expected": "load"}
+{"id": "t11", "prompt": "I need a formal cover letter written in Arabic for a marketing manager position.", "expected": "load"}
+{"id": "t12", "prompt": "اكتب لي email للعميل يوضح فيه أن الـ deployment تأجل إلى الأسبوع القادم بسبب مشكلة في الـ database.", "expected": "load"}
+{"id": "t13", "prompt": "Write a README for my project in Arabic, but keep the code blocks and command names in English.", "expected": "load"}
+{"id": "t14", "prompt": "اشرح لي ما هو الـ pull request وكيف أفتح واحدًا على GitHub، وضع الأوامر داخل code block.", "expected": "load"}
+{"id": "t15", "prompt": "Write a Python function that reverses a linked list, with type hints and a docstring.", "expected": "no_load"}
+{"id": "t16", "prompt": "Summarize the main differences between PostgreSQL and MySQL in a short English paragraph.", "expected": "no_load"}
+{"id": "t17", "prompt": "Write a polite English email to my manager asking to move our one-on-one to Thursday.", "expected": "no_load"}
+{"id": "t18", "prompt": "Fix the failing test in my project: pytest reports an AssertionError in test_parse_date.", "expected": "no_load"}
+{"id": "t19", "prompt": "اكتب لي رسالة قصيرة بالعامية المصرية أقول فيها لصاحبي إني هتأخر نص ساعة عن الميعاد.", "expected": "format_only"}
+{"id": "t20", "prompt": "اكتب لي تعليقًا بالعامية الخليجية على صورة رحلة برية مع الشباب.", "expected": "format_only"}

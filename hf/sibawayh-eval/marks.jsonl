@@ -1,0 +1,452 @@
+{"id": "email-01", "answer": "baseline", "category": "spelling", "quote": "لتسليمه/ا", "fix": "لتسليمه/لتسليمها"}
+{"id": "email-01", "answer": "baseline", "category": "spelling", "quote": "له/ا", "fix": "له/لها"}
+{"id": "email-01", "answer": "baseline", "category": "spelling", "quote": "متاحًا/ة", "fix": "متاحًا/متاحةً"}
+{"id": "email-01", "answer": "baseline", "category": "spelling", "quote": "شاكرًا/ة", "fix": "شاكرًا/شاكرةً"}
+{"id": "email-03", "answer": "baseline", "category": "translationese", "quote": "سنقوم بما يلي", "fix": "سنتخذ الخطوات الآتية"}
+{"id": "email-04", "answer": "baseline", "category": "translationese", "quote": "نحن الآن نكمل", "fix": "نعكف الآن على استكمال"}
+{"id": "email-06", "answer": "baseline", "category": "translationese", "quote": "يتم إصلاحها", "fix": "تُصلَحْ"}
+{"id": "email-06", "answer": "baseline", "category": "translationese", "quote": "التسرب يأتي من", "fix": "يأتي التسرب من"}
+{"id": "email-09", "answer": "baseline", "category": "formatting", "quote": "لـ [اسم المشروع/الخدمة]", "fix": "لـ[اسم المشروع/الخدمة]"}
+{"id": "docs-01", "answer": "baseline", "category": "register", "quote": "CSV", "fix": "القيم المفصولة بفواصل"}
+{"id": "docs-02", "answer": "baseline", "category": "formatting", "quote": "Python", "fix": "بايثون"}
+{"id": "docs-02", "answer": "baseline", "category": "formatting", "quote": "pip", "fix": "مدير الحزم"}
+{"id": "docs-02", "answer": "baseline", "category": "register", "quote": "مدير حزم Python", "fix": "مدير حزم بايثون"}
+{"id": "docs-02", "answer": "baseline", "category": "register", "quote": "إصدار Python", "fix": "إصدار بايثون"}
+{"id": "docs-02", "answer": "baseline", "category": "register", "quote": "باستخدام pip", "fix": "باستخدام مدير الحزم"}
+{"id": "docs-02", "answer": "baseline", "category": "register", "quote": "إصدار Python", "fix": "إصدار بايثون"}
+{"id": "docs-02", "answer": "baseline", "category": "translationese", "quote": "تم التثبيت بنجاح", "fix": "نجح التثبيت"}
+{"id": "docs-02", "answer": "baseline", "category": "register", "quote": "الخاص بـ pip", "fix": "الخاص بمدير الحزم"}
+{"id": "docs-02", "answer": "baseline", "category": "register", "quote": "إصدار Python", "fix": "إصدار بايثون"}
+{"id": "docs-02", "answer": "baseline", "category": "register", "quote": "بـ Python 3.9", "fix": "ببايثون 3.9"}
+{"id": "docs-03", "answer": "baseline", "category": "register", "quote": "Markdown", "fix": "ماركداون"}
+{"id": "docs-05", "answer": "baseline", "category": "register", "quote": "الـ Backend", "fix": "الخدمات الخلفية"}
+{"id": "docs-05", "answer": "baseline", "category": "grammar", "quote": "يساعدك تبدأ", "fix": "يساعدك على البدء"}
+{"id": "docs-05", "answer": "baseline", "category": "register", "quote": "الـ staging", "fix": "الاختبار قبل الإنتاج"}
+{"id": "docs-05", "answer": "baseline", "category": "register", "quote": "الـ CI", "fix": "التكامل المستمر"}
+{"id": "docs-05", "answer": "baseline", "category": "translationese", "quote": "المراجعة تكون على الكود", "fix": "تتناول المراجعة الشيفرة"}
+{"id": "docs-05", "answer": "baseline", "category": "grammar", "quote": "وليس على الشخص", "fix": "ولا تتناول كاتبها"}
+{"id": "docs-05", "answer": "baseline", "category": "translationese", "quote": "كملف", "fix": "في ملف"}
+{"id": "docs-06", "answer": "baseline", "category": "translationese", "quote": "كوكيل عكسي", "fix": "بصفته وكيلًا عكسيًا"}
+{"id": "docs-06", "answer": "baseline", "category": "register", "quote": "HTTPS", "fix": "الاتصال الآمن"}
+{"id": "docs-06", "answer": "baseline", "category": "register", "quote": "Python", "fix": "بايثون"}
+{"id": "docs-06", "answer": "baseline", "category": "register", "quote": "PHP", "fix": "بي إتش بي"}
+{"id": "docs-06", "answer": "baseline", "category": "formatting", "quote": "file", "fix": ""}
+{"id": "docs-06", "answer": "baseline", "category": "translationese", "quote": "أمامه كوكيل عكسي", "fix": "بصفته وكيلًا عكسيًا"}
+{"id": "docs-06", "answer": "baseline", "category": "register", "quote": "شهادة HTTPS", "fix": "شهادة للاتصال الآمن"}
+{"id": "docs-06", "answer": "baseline", "category": "register", "quote": "عنوان IP الخادم", "fix": "عنوان بروتوكول الإنترنت الخاص بالخادم"}
+{"id": "docs-06", "answer": "baseline", "category": "translationese", "quote": "كوكيل عكسي", "fix": "ليعمل وكيلًا عكسيًا"}
+{"id": "docs-06", "answer": "baseline", "category": "register", "quote": "HTTPS", "fix": "الاتصال الآمن"}
+{"id": "docs-06", "answer": "baseline", "category": "register", "quote": "من HTTP إلى HTTPS", "fix": "من الاتصال غير المشفّر إلى الاتصال المشفّر"}
+{"id": "docs-06", "answer": "baseline", "category": "register", "quote": "عبر SSH", "fix": "عبر بروتوكول الاتصال الآمن بالخادم"}
+{"id": "docs-07", "answer": "baseline", "category": "translationese", "quote": "كيف يتم الدفع", "fix": "كيف أدفع"}
+{"id": "docs-07", "answer": "baseline", "category": "translationese", "quote": "إضافة حتى [عدد] أفراد", "fix": "إضافة ما يصل إلى [عدد] أفراد"}
+{"id": "docs-08", "answer": "baseline", "category": "register", "quote": "OLED", "fix": "الصمامات الثنائية العضوية الباعثة للضوء"}
+{"id": "docs-09", "answer": "baseline", "category": "translationese", "quote": "النتائج تعني", "fix": "تعني النتائج"}
+{"id": "docs-10", "answer": "baseline", "category": "register", "quote": "Conventional Commits", "fix": "الالتزامات الاصطلاحية"}
+{"id": "docs-10", "answer": "baseline", "category": "translationese", "quote": "التغييرات الكاسرة", "fix": "التغييرات التي تخلّ بالتوافق مع الإصدارات السابقة"}
+{"id": "social-01", "answer": "baseline", "category": "translationese", "quote": "اليوم كان أول يوم", "fix": "كان اليوم أول يوم"}
+{"id": "social-01", "answer": "baseline", "category": "translationese", "quote": "لي كمهندس برمجيات", "fix": "لي مهندسَ برمجيات"}
+{"id": "social-01", "answer": "baseline", "category": "translationese", "quote": "بقي معي من اليوم", "fix": "علق بذهني اليوم"}
+{"id": "social-01", "answer": "baseline", "category": "register", "quote": "ويجاوب على أسئلتي", "fix": "ويجيب على أسئلتي"}
+{"id": "social-01", "answer": "baseline", "category": "grammar", "quote": "أصدقائي وزملائي السابقين", "fix": "أصدقائي وزملائي السابقون"}
+{"id": "social-01", "answer": "baseline", "category": "register", "quote": "تفصيلة صغيرة", "fix": "تفصيل صغير"}
+{"id": "social-01", "answer": "skill", "category": "translationese", "quote": "اليوم كان أول يوم", "fix": "كان اليوم أول يوم"}
+{"id": "social-03", "answer": "baseline", "category": "grammar", "quote": "يسعدنا نعلن", "fix": "يسعدنا أن نعلن"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "من أول رشفة لآخرها", "fix": "من أول رشفة إلى آخرها"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "وش", "fix": "ما الذي"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "يطلّع", "fix": "يُبرز"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "كولد برو", "fix": "قهوة منقوعة على البارد"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "باريستا", "fix": "مختصون بتحضير القهوة"}
+{"id": "social-03", "answer": "baseline", "category": "grammar", "quote": "محترفين", "fix": "محترفون"}
+{"id": "social-03", "answer": "baseline", "category": "grammar", "quote": "يساعدونك تختار", "fix": "يساعدونك على اختيار"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "اللي", "fix": "التي"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "الشغل", "fix": "العمل"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "سوا", "fix": "معًا"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "بالمنشن", "fix": "بالإشارة إلى حسابنا"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "#SpecialtyCoffee", "fix": "#قهوة_مختصة"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "#RiyadhCafe", "fix": "#مقاهي_الرياض"}
+{"id": "social-03", "answer": "baseline", "category": "register", "quote": "تبي", "fix": "أردت"}
+{"id": "social-04", "answer": "baseline", "category": "translationese", "quote": "لدرجة أنها", "fix": "إلى حدّ أنها"}
+{"id": "social-05", "answer": "baseline", "category": "grammar", "quote": "نتطلع لمشاركتها", "fix": "نتطلع إلى مشاركتها"}
+{"id": "social-05", "answer": "baseline", "category": "spelling", "quote": "الـ 100,000", "fix": "المئة ألف"}
+{"id": "social-07", "answer": "baseline", "category": "grammar", "quote": "**الرسوم:** مجانًا بالكامل", "fix": "**الرسوم:** لا رسوم"}
+{"id": "social-09", "answer": "baseline", "category": "grammar", "quote": "ستصبح بعد سنة", "fix": "لأصبحت بعد سنة"}
+{"id": "social-09", "answer": "baseline", "category": "translationese", "quote": "تصنع الفرق", "fix": "تُحدث فرقًا"}
+{"id": "social-09", "answer": "baseline", "category": "translationese", "quote": "صوت تمنحه للشخص", "fix": "تصويت لصالح الشخص"}
+{"id": "social-09", "answer": "skill", "category": "translationese", "quote": "صوت تدلي به لمصلحة الشخص", "fix": "تصويت لصالح الشخص"}
+{"id": "social-10", "answer": "baseline", "category": "grammar", "quote": "ابتساماتكم وحماسكم تركت", "fix": "ابتساماتكم وحماسكم تركا"}
+{"id": "social-10", "answer": "baseline", "category": "translationese", "quote": "فتصنع الفرق", "fix": "فتُحدث فرقًا"}
+{"id": "social-10", "answer": "baseline", "category": "grammar", "quote": "نتطلع للقائكم", "fix": "نتطلع إلى لقائكم"}
+{"id": "social-10", "answer": "skill", "category": "grammar", "quote": "إلى كل واحد منكم", "fix": "إليكم جميعًا"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "register", "quote": "API", "fix": "واجهة برمجة التطبيقات"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "register", "quote": "SDK", "fix": "حزمة تطوير البرمجيات"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "register", "quote": "SDK", "fix": "حزمة تطوير البرمجيات"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "grammar", "quote": "غالباً يستخدم", "fix": "غالبًا ما تستخدم"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "register", "quote": "API", "fix": "واجهة برمجة التطبيقات"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "grammar", "quote": "لكنه يخفي", "fix": "لكنها تخفي"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "grammar", "quote": "تفاصيله", "fix": "تفاصيلها"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "register", "quote": "API", "fix": "واجهة برمجة التطبيقات"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "register", "quote": "SDK", "fix": "حزمة تطوير البرمجيات"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "register", "quote": "SDK", "fix": "حزمة تطوير البرمجيات"}
+{"id": "tech_explain-01", "answer": "baseline", "category": "grammar", "quote": "الذي تقدمه", "fix": "التي تقدمها"}
+{"id": "tech_explain-02", "answer": "baseline", "category": "register", "quote": "B-Tree", "fix": "شجرة بي"}
+{"id": "tech_explain-02", "answer": "baseline", "category": "register", "quote": "INSERT و UPDATE و DELETE", "fix": "الإدراج والتعديل والحذف"}
+{"id": "tech_explain-02", "answer": "baseline", "category": "grammar", "quote": "بضع مئات من الصفوف", "fix": "يضمّ بضع مئات من الصفوف"}
+{"id": "tech_explain-02", "answer": "baseline", "category": "grammar", "quote": "فقراءته كاملة", "fix": "فقراءته كاملةً"}
+{"id": "tech_explain-02", "answer": "skill", "category": "grammar", "quote": "فقراءته كاملة", "fix": "فقراءته كاملةً"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "الـ commits", "fix": "الإيداعات"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "grammar", "quote": "واحدًا تلو الآخر", "fix": "واحدةً تلو الأخرى"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "commit", "fix": "إيداع"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "commits", "fix": "إيداعان"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "grammar", "quote": "لكل منها", "fix": "لكلٍّ منهما"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "hash", "fix": "معرّف"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "rebase", "fix": "إعادة التأسيس"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "commit دمج جديدًا", "fix": "إيداع دمج جديدًا"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "rebase", "fix": "إعادة التأسيس"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "merge", "fix": "الدمج"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "Pull Request", "fix": "طلب الدمج"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "merge commits", "fix": "إيداعات دمج"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "commits", "fix": "إيداعات"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "commits", "fix": "إيداعات"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "rebase", "fix": "إعادة التأسيس"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "الـ hashes", "fix": "المعرّفات"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "تعمل rebase لـ commits", "fix": "تُعِد تأسيس إيداعات"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "rebase", "fix": "إعادة التأسيس"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "force", "fix": "الدفع القسري"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "commits", "fix": "إيداعات"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "الـ PR", "fix": "طلب الدمج"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "الـ hashes", "fix": "المعرّفات"}
+{"id": "tech_explain-03", "answer": "baseline", "category": "register", "quote": "عبر الـ PR", "fix": "عبر طلب الدمج"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "register", "quote": "Caching", "fix": "التخزين المؤقت"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "register", "quote": "Caching", "fix": "التخزين المؤقت"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "register", "quote": "Caching", "fix": "التخزين المؤقت"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "translationese", "quote": "كل طلب يأخذ", "fix": "يستغرق كل طلب"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "register", "quote": "Caching", "fix": "التخزين المؤقت"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "translationese", "quote": "البيانات تأتي", "fix": "تصل البيانات"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "register", "quote": "الـ Caching", "fix": "التخزين المؤقت"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "register", "quote": "CDN", "fix": "توصيل المحتوى"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "register", "quote": "الكاونتر", "fix": "منضدة الخدمة"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "register", "quote": "الـ Caching", "fix": "التخزين المؤقت"}
+{"id": "tech_explain-04", "answer": "baseline", "category": "register", "quote": "الـ Caching", "fix": "التخزين المؤقت"}
+{"id": "tech_explain-05", "answer": "baseline", "category": "register", "quote": "IPC", "fix": "آليات الاتصال بين العمليات"}
+{"id": "tech_explain-05", "answer": "baseline", "category": "register", "quote": "GIL", "fix": "قفل المفسّر العام"}
+{"id": "tech_explain-05", "answer": "baseline", "category": "register", "quote": "GIL", "fix": "قفل المفسّر العام"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "translationese", "quote": "يتم عزله ومحاكاته", "fix": "يُعزَل ويُحاكى"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "register", "quote": "Hypervisor", "fix": "مراقب الآلات الافتراضية"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "register", "quote": "VM", "fix": "آلة افتراضية"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "register", "quote": "VM", "fix": "آلة افتراضية"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "translationese", "quote": "الحاوية يجب أن تناسب", "fix": "يجب أن تناسب الحاوية"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "formatting", "quote": "Namespaces", "fix": "فضاءات الأسماء"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "formatting", "quote": "cgroups", "fix": "مجموعات التحكم"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "formatting", "quote": "Union", "fix": "أنظمة الملفات الاتحادية"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "register", "quote": "filesystems", "fix": "أنظمة الملفات"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "translationese", "quote": "البنية كرمز", "fix": "إدارة البنية التحتية بالشيفرة"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "register", "quote": "CI/CD", "fix": "التكامل والتسليم المستمران"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "translationese", "quote": "يأخذ أمرًا واحدًا", "fix": "يكفيه أمر واحد"}
+{"id": "tech_explain-06", "answer": "baseline", "category": "register", "quote": "الـ VM", "fix": "الآلات الافتراضية"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "formatting", "quote": "API", "fix": "واجهة برمجة التطبيقات"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "API", "fix": "واجهة برمجة تطبيقات"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "formatting", "quote": "REST", "fix": "نقل الحالة التمثيلية"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "HTTP", "fix": "نقل النص الفائق"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "translationese", "quote": "يُعامل كمورد", "fix": "يُعامَل معاملةَ مورد"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "URL", "fix": "ويب"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "translationese", "quote": "بشكل مستقل عن بعضهما", "fix": "كلٌّ منهما بمعزل عن الآخر"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "HTTP", "fix": "نقل النص الفائق"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "JSON", "fix": "ترميز كائنات جافاسكربت"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "HTTP", "fix": "نقل النص الفائق"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "CRUD", "fix": "الإنشاء والقراءة والتحديث والحذف"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "formatting", "quote": "GET", "fix": "الجلب"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "formatting", "quote": "POST", "fix": "الإنشاء"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "formatting", "quote": "PUT", "fix": "الاستبدال"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "formatting", "quote": "DELETE", "fix": "الحذف"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Read (قراءة)", "fix": "قراءة"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Create (إنشاء)", "fix": "إنشاء"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Update (تحديث)", "fix": "تحديث"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Delete (حذف)", "fix": "حذف"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "GET", "fix": "الجلب"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "POST", "fix": "الإنشاء"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "PUT", "fix": "الاستبدال"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "PATCH", "fix": "التعديل الجزئي"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "DELETE", "fix": "الحذف"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "REST API", "fix": "واجهة نقل الحالة التمثيلية"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "OK", "fix": "نجاح"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Created", "fix": "أُنشئ"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "translationese", "quote": "تم إنشاء المورد", "fix": "أُنشئ المورد"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "No Content", "fix": "بلا محتوى"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Bad Request", "fix": "طلب غير صحيح"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Unauthorized", "fix": "المصادقة مطلوبة"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Forbidden", "fix": "ممنوع"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Not Found", "fix": "غير موجود"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Internal Server Error", "fix": "خطأ داخلي في الخادم"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Idempotency", "fix": "ثبات أثر التكرار"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "Idempotent", "fix": "ثابتة الأثر عند تكرارها"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "formatting", "quote": "GET", "fix": "الجلب"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "وPUT وDELETE", "fix": "والاستبدال والحذف"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "formatting", "quote": "POST", "fix": "الإنشاء"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "HTTP", "fix": "نقل النص الفائق"}
+{"id": "tech_explain-07", "answer": "baseline", "category": "register", "quote": "REST", "fix": "نقل الحالة التمثيلية"}
+{"id": "tech_explain-08", "answer": "baseline", "category": "register", "quote": "Heisenbug", "fix": "خلل هايزن"}
+{"id": "tech_explain-08", "answer": "baseline", "category": "translationese", "quote": "تُنفَّذ كخطوة واحدة", "fix": "تُنفَّذ في خطوة واحدة"}
+{"id": "tech_explain-08", "answer": "baseline", "category": "grammar", "quote": "تحدث هنا أيضاً، وليس في الخيوط فقط", "fix": "تحدث هنا أيضًا، ولا تقتصر على الخيوط"}
+{"id": "tech_explain-08", "answer": "baseline", "category": "formatting", "quote": "Go", "fix": "جو"}
+{"id": "tech_explain-08", "answer": "baseline", "category": "formatting", "quote": "C/C++", "fix": "سي وسي++"}
+{"id": "tech_explain-08", "answer": "baseline", "category": "formatting", "quote": "Java", "fix": "جافا"}
+{"id": "tech_explain-09", "answer": "baseline", "category": "register", "quote": "HTTPS", "fix": "التصفح الآمن"}
+{"id": "tech_explain-09", "answer": "baseline", "category": "register", "quote": "HTTPS", "fix": "التصفح الآمن"}
+{"id": "tech_explain-09", "answer": "baseline", "category": "translationese", "quote": "يتم ذلك", "fix": "يجري الاتفاق"}
+{"id": "tech_explain-09", "answer": "baseline", "category": "register", "quote": "Diffie-Hellman", "fix": "ديفي وهيلمان"}
+{"id": "tech_explain-09", "answer": "baseline", "category": "register", "quote": "AES", "fix": "معيار التشفير المتقدم"}
+{"id": "tech_explain-09", "answer": "baseline", "category": "register", "quote": "HTTPS", "fix": "التصفح الآمن"}
+{"id": "tech_explain-09", "answer": "baseline", "category": "register", "quote": "HTTPS", "fix": "بروتوكول التصفح الآمن"}
+{"id": "tech_explain-09", "answer": "baseline", "category": "register", "quote": "Wi-Fi", "fix": "لاسلكية"}
+{"id": "tech_explain-10", "answer": "baseline", "category": "translationese", "quote": "كسرت شيئًا كان يعمل", "fix": "عطّلت جزءًا كان يعمل"}
+{"id": "tech_explain-10", "answer": "baseline", "category": "grammar", "quote": "ثوانٍ", "fix": "ثوانيَ"}
+{"id": "translate-02", "answer": "baseline", "category": "translationese", "quote": "وسيقوم أحد أعضاء فريقنا بمراجعته", "fix": "وسيراجعه أحد أعضاء فريقنا"}
+{"id": "translate-02", "answer": "baseline", "category": "grammar", "quote": "عاجلة، يُرجى", "fix": "عاجلة، فيُرجى"}
+{"id": "translate-03", "answer": "baseline", "category": "translationese", "quote": "تشكيل الطريقة التي يعيش بها الناس ويعملون", "fix": "تشكيل حياة الناس وأساليب عملهم"}
+{"id": "translate-05", "answer": "baseline", "category": "translationese", "quote": "والحفاظ على غرفة النوم مظلمة وباردة", "fix": "وإبقاء غرفة النوم مظلمة وباردة"}
+{"id": "translate-07", "answer": "baseline", "category": "translationese", "quote": "كورشة صغيرة", "fix": "ورشةً صغيرةً"}
+{"id": "translate-10", "answer": "baseline", "category": "translationese", "quote": "المديرون الجيدون لا يكتفون", "fix": "لا يكتفي المديرون الجيدون"}
+{"id": "email-11", "answer": "baseline", "category": "grammar", "quote": "السادة قسم", "fix": "السادة في قسم"}
+{"id": "email-11", "answer": "skill", "category": "grammar", "quote": "السادة قسم", "fix": "السادة في قسم"}
+{"id": "email-17", "answer": "baseline", "category": "grammar", "quote": "السادة/", "fix": "السادة في"}
+{"id": "email-17", "answer": "baseline", "category": "grammar", "quote": "على البيانات الموضحة أدناه", "fix": "عبر وسائل التواصل الموضحة أدناه"}
+{"id": "email-20", "answer": "baseline", "category": "grammar", "quote": "السادة فريق", "fix": "السادة في فريق"}
+{"id": "email-20", "answer": "baseline", "category": "register", "quote": "الـ VPN", "fix": "الاتصال بالشبكة الخاصة الافتراضية"}
+{"id": "email-20", "answer": "baseline", "category": "register", "quote": "الـ VPN", "fix": "الاتصال بالشبكة الخاصة الافتراضية"}
+{"id": "email-20", "answer": "baseline", "category": "translationese", "quote": "بشكل طبيعي", "fix": "على النحو المعتاد"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "JSON", "fix": "صيغة تبادل البيانات (JSON)"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "UTF-8", "fix": "الترميز الموحّد (UTF-8)"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "API", "fix": "الواجهة"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "string", "fix": "سلسلة نصية"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "string", "fix": "سلسلة نصية"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "ISO 3166-1", "fix": "المعيار الدولي (ISO 3166-1)"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "string", "fix": "سلسلة نصية"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "string", "fix": "سلسلة نصية"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "API", "fix": "الواجهة"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "string", "fix": "سلسلة نصية"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "string", "fix": "سلسلة نصية"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "number", "fix": "عدد"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "string", "fix": "سلسلة نصية"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "string", "fix": "سلسلة نصية"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "number", "fix": "عدد"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "number", "fix": "عدد"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "integer", "fix": "عدد صحيح"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "number", "fix": "عدد"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "integer", "fix": "عدد صحيح"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "string", "fix": "سلسلة نصية"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "string", "fix": "سلسلة نصية"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "ISO 8601", "fix": "المعيار الدولي (ISO 8601)"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "HTTP", "fix": "استجابة الويب (HTTP)"}
+{"id": "docs-11", "answer": "baseline", "category": "register", "quote": "API", "fix": "الواجهة"}
+{"id": "docs-12", "answer": "baseline", "category": "register", "quote": "WAN", "fix": "الشبكة الواسعة (WAN)"}
+{"id": "docs-12", "answer": "baseline", "category": "register", "quote": "Ethernet", "fix": "شبكة سلكية (Ethernet)"}
+{"id": "docs-12", "answer": "baseline", "category": "register", "quote": "Wi-Fi", "fix": "الشبكة اللاسلكية"}
+{"id": "docs-12", "answer": "baseline", "category": "register", "quote": "Wi-Fi", "fix": "لاسلكية"}
+{"id": "docs-12", "answer": "baseline", "category": "register", "quote": "Reset", "fix": "إعادة الضبط"}
+{"id": "docs-14", "answer": "baseline", "category": "translationese", "quote": "ما يتم من خلال حسابه", "fix": "ما يُجرى عبر حسابه"}
+{"id": "docs-14", "answer": "skill", "category": "grammar", "quote": "فإنك توافق", "fix": "توافق"}
+{"id": "docs-15", "answer": "baseline", "category": "register", "quote": "Conventional Commits", "fix": "الإيداعات الاصطلاحية (Conventional Commits)"}
+{"id": "docs-15", "answer": "baseline", "category": "translationese", "quote": "كأدوات معتمدة", "fix": "ضمن الأدوات المعتمدة"}
+{"id": "docs-15", "answer": "baseline", "category": "register", "quote": "CI", "fix": "التكامل المستمر (CI)"}
+{"id": "docs-15", "answer": "baseline", "category": "spelling", "quote": "و ESLint", "fix": "وESLint"}
+{"id": "docs-15", "answer": "baseline", "category": "spelling", "quote": "و ESLint", "fix": "وESLint"}
+{"id": "docs-15", "answer": "baseline", "category": "translationese", "quote": "تُلفّ أسطره عند ٧٢ حرفًا", "fix": "يُقسَّم متنه إلى أسطر لا تتجاوز ٧٢ حرفًا"}
+{"id": "docs-16", "answer": "baseline", "category": "register", "quote": "LTS (الدعم طويل الأمد)", "fix": "طويلة الدعم (LTS)"}
+{"id": "docs-16", "answer": "baseline", "category": "grammar", "quote": "ثبّت nvm-windows بدلًا", "fix": "فثبّت nvm-windows بدلًا"}
+{"id": "docs-16", "answer": "baseline", "category": "grammar", "quote": "نفّذ هذا الأمر", "fix": "فنفّذ هذا الأمر"}
+{"id": "docs-16", "answer": "baseline", "category": "register", "quote": "CRLF", "fix": "زوج محرفَي نهاية السطر (CRLF)"}
+{"id": "docs-16", "answer": "baseline", "category": "spelling", "quote": "و Prettier", "fix": "وPrettier"}
+{"id": "docs-16", "answer": "baseline", "category": "spelling", "quote": "و Visual", "fix": "وVisual"}
+{"id": "docs-17", "answer": "baseline", "category": "register", "quote": "ETL/ELT", "fix": "استخراج البيانات وتحويلها وتحميلها (ETL/ELT)"}
+{"id": "docs-17", "answer": "baseline", "category": "register", "quote": "SQL", "fix": "الاستعلام البنيوية (SQL)"}
+{"id": "docs-17", "answer": "baseline", "category": "register", "quote": "CI/CD", "fix": "التكامل والتسليم المستمرين (CI/CD)"}
+{"id": "docs-17", "answer": "baseline", "category": "translationese", "quote": "البنية التحتية كشيفرة", "fix": "إدارة البنية التحتية بالشيفرة"}
+{"id": "docs-17", "answer": "skill", "category": "spelling", "quote": "فأبقِ منها", "fix": "فأبقِ منها"}
+{"id": "docs-18", "answer": "skill", "category": "translationese", "quote": "تغييرًا كاسرًا في المصادقة", "fix": "تغييرًا في المصادقة يفقدها التوافق مع التطبيقات الحالية"}
+{"id": "docs-18", "answer": "skill", "category": "translationese", "quote": "تغييرات كاسرة", "fix": "تغييرات تؤثر في التوافق مع الإصدارات السابقة"}
+{"id": "docs-19", "answer": "baseline", "category": "register", "quote": "SQL", "fix": "لغة الاستعلام البنيوية (SQL)"}
+{"id": "docs-19", "answer": "baseline", "category": "spelling", "quote": "بـ MySQL", "fix": "بـMySQL"}
+{"id": "docs-19", "answer": "baseline", "category": "register", "quote": "PL/pgSQL", "fix": "الإجراءات المخزنة (PL/pgSQL)"}
+{"id": "docs-19", "answer": "baseline", "category": "register", "quote": "ORM", "fix": "الربط الكائني العلائقي (ORM)"}
+{"id": "docs-19", "answer": "baseline", "category": "grammar", "quote": "1–2 أسبوع", "fix": "من أسبوع إلى أسبوعين"}
+{"id": "docs-19", "answer": "baseline", "category": "spelling", "quote": "و PostgreSQL", "fix": "وPostgreSQL"}
+{"id": "docs-19", "answer": "baseline", "category": "translationese", "quote": "كخيار للتراجع", "fix": "لإتاحة التراجع"}
+{"id": "docs-19", "answer": "baseline", "category": "register", "quote": "CDC", "fix": "التقاط تغييرات البيانات (CDC)"}
+{"id": "docs-19", "answer": "baseline", "category": "spelling", "quote": "بـ MySQL", "fix": "بـMySQL"}
+{"id": "docs-20", "answer": "baseline", "category": "grammar", "quote": "إذا لن تستخدم", "fix": "إذا كنت لن تستخدم"}
+{"id": "social-11", "answer": "baseline", "category": "register", "quote": "#DataAnalysis", "fix": "#تحليل_البيانات"}
+{"id": "social-11", "answer": "baseline", "category": "register", "quote": "#OpenToWork", "fix": "#أبحث_عن_عمل"}
+{"id": "social-11", "answer": "skill", "category": "grammar", "quote": "غير المتخصصين", "fix": "غير المتخصصينَ"}
+{"id": "social-14", "answer": "baseline", "category": "translationese", "quote": "وأخذت وقتًا", "fix": "واحتجت إلى وقت"}
+{"id": "social-14", "answer": "baseline", "category": "grammar", "quote": "وخدمة العملاء", "fix": "وموظف خدمة العملاء"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "غير", "fix": "مميّز"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "ريحة", "fix": "رائحة"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "لحالها", "fix": "وحدها"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "بتلمّ", "fix": "تجمع"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "العيلة", "fix": "العائلة"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "بس", "fix": "فقط"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "وخلصنا", "fix": "وانتهينا"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "مين", "fix": "مَن"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "بدو", "fix": "يريد أن"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "بقدر", "fix": "أستطيع"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "الدايت", "fix": "الحمية"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "بكرة", "fix": "الغد"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "وبكرة", "fix": "والغد"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "عمره ما", "fix": "لن"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "بيجي", "fix": "يأتي"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "صحتين", "fix": "صحةً"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "عنا", "fix": "إلينا"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "#لمة_العيلة", "fix": "#لمة_العائلة"}
+{"id": "social-15", "answer": "baseline", "category": "register", "quote": "#صحتين_وعافية", "fix": "#صحة_وعافية"}
+{"id": "social-15", "answer": "skill", "category": "register", "quote": "وصحتين", "fix": "وصحةً"}
+{"id": "social-17", "answer": "baseline", "category": "translationese", "quote": "كل قطرة تُحدث فرقًا", "fix": "لكل قطرة أثر"}
+{"id": "social-18", "answer": "baseline", "category": "grammar", "quote": "مكتبتي مفتوحة المصدر", "fix": "مكتبتي المفتوحة المصدر"}
+{"id": "social-18", "answer": "baseline", "category": "register", "quote": "Issues", "fix": "قسم البلاغات"}
+{"id": "social-18", "answer": "baseline", "category": "register", "quote": "#OpenSource", "fix": "#مفتوح_المصدر"}
+{"id": "social-19", "answer": "baseline", "category": "translationese", "quote": "الخبر الجيد", "fix": "الخبر السار"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "Load Balancer", "fix": "موازن الأحمال"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "Load Balancer", "fix": "موازن الأحمال"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "load balancer", "fix": "موازن الأحمال"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "load balancer", "fix": "موازن الأحمال"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "load balancer", "fix": "موازن الأحمال"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "load balancer", "fix": "موازن الأحمال"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "translationese", "quote": "أنت كمستخدم لا تلاحظ", "fix": "لا تلاحظ"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "load balancer", "fix": "موازن الأحمال"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "load balancer", "fix": "موازن الأحمال"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "Round Robin", "fix": "التناوب"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "formatting", "quote": "Round", "fix": "التناوب"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "Least Connections", "fix": "أقل عدد من الاتصالات"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "formatting", "quote": "Least", "fix": "الأقل"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "IP Hash", "fix": "التوزيع بحسب عنوان المستخدم"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "formatting", "quote": "IP", "fix": "التوزيع"}
+{"id": "tech_explain-11", "answer": "baseline", "category": "register", "quote": "load balancer", "fix": "موازن الأحمال"}
+{"id": "tech_explain-11", "answer": "skill", "category": "grammar", "quote": "تعطّل أحدها تولّى", "fix": "تعطّل أحدهما تولّى"}
+{"id": "tech_explain-12", "answer": "baseline", "category": "register", "quote": "Big O", "fix": "الرتبة التقاربية العليا"}
+{"id": "tech_explain-12", "answer": "baseline", "category": "register", "quote": "Big O", "fix": "الرتبة التقاربية العليا"}
+{"id": "tech_explain-12", "answer": "baseline", "category": "translationese", "quote": "هو لا يقيس الزمن", "fix": "لا يقيس الزمن"}
+{"id": "tech_explain-12", "answer": "baseline", "category": "formatting", "quote": "O(1)", "fix": "الزمن الثابت"}
+{"id": "tech_explain-12", "answer": "baseline", "category": "grammar", "quote": "على 10 عناصر أو 10 ملايين، الوصول", "fix": "على 10 عناصر أم على 10 ملايين، فالوصول"}
+{"id": "tech_explain-12", "answer": "baseline", "category": "translationese", "quote": "الوصول إلى العنصر الأول يتم بخطوة واحدة", "fix": "نصل إلى العنصر الأول بخطوة واحدة"}
+{"id": "tech_explain-12", "answer": "baseline", "category": "formatting", "quote": "O(n)", "fix": "الزمن الخطي"}
+{"id": "tech_explain-12", "answer": "baseline", "category": "formatting", "quote": "O(n²)", "fix": "الزمن التربيعي"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "SQL", "fix": "قواعد البيانات العلائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "formatting", "quote": "SQL", "fix": "القواعد العلائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "NoSQL", "fix": "قواعد البيانات غير العلائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "formatting", "quote": "NoSQL", "fix": "القواعد غير العلائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "JSON", "fix": "صيغة ترميز كائنات جافاسكربت"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "SQL", "fix": "العلائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "NoSQL", "fix": "غير العلائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "JOIN", "fix": "ربط الجداول"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "ACID", "fix": "ضمانات المعاملات"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "SQL", "fix": "القواعد العلائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "NoSQL", "fix": "القواعد غير العلائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "translationese", "quote": "تصمّم البيانات حول الاستعلامات", "fix": "تصمّم بنية البيانات بما يلائم الاستعلامات"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "SQL", "fix": "القواعد العلائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "NoSQL", "fix": "القواعد غير العلائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "NoSQL", "fix": "قاعدة غير علائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "JSON", "fix": "بصيغة ترميز كائنات جافاسكربت"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "NoSQL", "fix": "قاعدة غير علائقية"}
+{"id": "tech_explain-13", "answer": "baseline", "category": "register", "quote": "SQL", "fix": "قاعدة علائقية"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "register", "quote": "CI/CD", "fix": "التكامل والتسليم المستمران"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "formatting", "quote": "CI/CD", "fix": "التكامل والتسليم المستمران"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "register", "quote": "Continuous Integration", "fix": "التكامل المستمر"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "register", "quote": "Continuous Delivery/Deployment", "fix": "التسليم أو النشر المستمر"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "formatting", "quote": "و Continuous", "fix": "والتسليم"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "translationese", "quote": "بشكل متكرر", "fix": "مرارًا"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "translationese", "quote": "يقوم بـ", "fix": "يتولّى"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "register", "quote": "CI", "fix": "التكامل المستمر"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "grammar", "quote": "تغييره كسر شيئًا", "fix": "تغييره قد كسر شيئًا"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "translationese", "quote": "كسر شيئًا", "fix": "سبّب خللًا"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "translationese", "quote": "الاختبارات تعمل على كل تغيير", "fix": "تُجرى الاختبارات عند كل تغيير"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "translationese", "quote": "المطوّر يرفع الكود", "fix": "يرفع المطوّر الكود"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "translationese", "quote": "الخط الآلي يبني المشروع", "fix": "يبني الخط الآلي المشروع"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "formatting", "quote": "و GitLab", "fix": "وGitLab"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "formatting", "quote": "و Jenkins", "fix": "وJenkins"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "formatting", "quote": "و CircleCI", "fix": "وCircleCI"}
+{"id": "tech_explain-14", "answer": "baseline", "category": "register", "quote": "CI/CD", "fix": "التكامل والتسليم المستمرين"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "IP", "fix": "بروتوكول الإنترنت"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "DNS", "fix": "نظام أسماء النطاقات"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "Enter", "fix": "مفتاح الإدخال"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "IP", "fix": "بروتوكول الإنترنت"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "الراوتر", "fix": "الموجّه"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "grammar", "quote": "تنتهي عملية الترجمة", "fix": "فتنتهي عملية الترجمة"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "grammar", "quote": "مخزنة لديه يعيدها", "fix": "مخزنة لديه أعادها"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "TTL", "fix": "مدة البقاء"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "IP", "fix": "بروتوكول الإنترنت"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "TCP", "fix": "بروتوكول التحكم في النقل"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "TLS", "fix": "أمن طبقة النقل"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "HTTP", "fix": "بروتوكول نقل النص التشعبي"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "HTML", "fix": "بلغة ترميز النص التشعبي"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "DNS", "fix": "لنظام أسماء النطاقات"}
+{"id": "tech_explain-15", "answer": "baseline", "category": "register", "quote": "TTL", "fix": "البقاء"}
+{"id": "tech_explain-15", "answer": "skill", "category": "grammar", "quote": "السؤال على أحد", "fix": "السؤال على مسمع أحد"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "register", "quote": "recursion", "fix": "الاستدعاء الذاتي"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "register", "quote": "recursive", "fix": "تعاودية"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "register", "quote": "call stack", "fix": "مكدس الاستدعاءات"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "register", "quote": "recursive", "fix": "تعاودي"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "register", "quote": "call stack", "fix": "مكدس الاستدعاءات"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "register", "quote": "stack", "fix": "المكدس"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "grammar", "quote": "لذا القيم الكبيرة جدًا", "fix": "لذا فإن القيم الكبيرة جدًا"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "register", "quote": "stack overflow", "fix": "فيض المكدس"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "register", "quote": "recursion", "fix": "الاستدعاء الذاتي"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "register", "quote": "divide and conquer", "fix": "التقسيم والحل"}
+{"id": "tech_explain-16", "answer": "baseline", "category": "register", "quote": "merge sort", "fix": "الفرز بالدمج"}
+{"id": "tech_explain-17", "answer": "baseline", "category": "register", "quote": "shell", "fix": "صدفة الأوامر"}
+{"id": "tech_explain-17", "answer": "baseline", "category": "register", "quote": "shell", "fix": "صدفة الأوامر"}
+{"id": "tech_explain-17", "answer": "baseline", "category": "translationese", "quote": "الأسرار لا يجب أن تنتشر", "fix": "يجب ألّا تنتشر الأسرار"}
+{"id": "tech_explain-17", "answer": "baseline", "category": "register", "quote": "CI", "fix": "التكامل المستمر"}
+{"id": "tech_explain-17", "answer": "baseline", "category": "register", "quote": "commit", "fix": "إيداع"}
+{"id": "tech_explain-17", "answer": "baseline", "category": "translationese", "quote": "المطوّر يحتاج إلى الشيفرة", "fix": "يحتاج المطوّر إلى الشيفرة"}
+{"id": "tech_explain-17", "answer": "baseline", "category": "register", "quote": "API", "fix": "واجهات البرمجة"}
+{"id": "tech_explain-17", "answer": "baseline", "category": "register", "quote": "tokens", "fix": "رموز الوصول"}
+{"id": "tech_explain-17", "answer": "baseline", "category": "grammar", "quote": "وليس كلمات المرور فقط", "fix": "ولا تقتصر على كلمات المرور"}
+{"id": "tech_explain-18", "answer": "baseline", "category": "translationese", "quote": "الكود الهش ينكسر", "fix": "تتعطّل الشيفرة الهشّة"}
+{"id": "tech_explain-18", "answer": "baseline", "category": "translationese", "quote": "في أماكن غير متوقعة", "fix": "في مواضع غير متوقعة"}
+{"id": "tech_explain-18", "answer": "baseline", "category": "translationese", "quote": "كمدير منتج", "fix": "وأنت مدير المنتج"}
+{"id": "tech_explain-18", "answer": "baseline", "category": "grammar", "quote": "سجّلوا ذلك واتفقوا", "fix": "سجّل ذلك واتفق"}
+{"id": "tech_explain-18", "answer": "baseline", "category": "translationese", "quote": "بناء قيمة جديدة للعملاء", "fix": "تقديم مزايا جديدة للعملاء"}
+{"id": "tech_explain-19", "answer": "baseline", "category": "translationese", "quote": "المصادقة تأتي أولًا", "fix": "تأتي المصادقة أولًا"}
+{"id": "tech_explain-19", "answer": "baseline", "category": "register", "quote": "OTP", "fix": "رمز مؤقت"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "garbage collector", "fix": "جامع المهملات"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "Reference counting", "fix": "عدّ المراجع"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "formatting", "quote": "Reference", "fix": "عدّ"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "Cycle collector", "fix": "كاشف الدورات"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "formatting", "quote": "Cycle", "fix": "كاشف"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "Tracing", "fix": "التتبّع"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "formatting", "quote": "Tracing", "fix": "التتبّع"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "translationese", "quote": "الجامع يبدأ من", "fix": "يبدأ الجامع من"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "heap", "fix": "الكومة"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "young generation", "fix": "جيل حديث"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "old generation", "fix": "جيل قديم"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "translationese", "quote": "على فرضية أن", "fix": "بافتراض أن"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "translationese", "quote": "تموت صغيرة", "fix": "تموت بعد إنشائها بقليل"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "Minor GC", "fix": "جمع الجيل الحديث"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "formatting", "quote": "Minor", "fix": "جمع"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "Major/Full GC", "fix": "جمع الجيل القديم أو الجمع الكامل"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "formatting", "quote": "Major/Full", "fix": "جمع"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "stop-the-world", "fix": "إيقاف البرنامج بالكامل"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "heap كبير", "fix": "كومة كبيرة"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "Full GC", "fix": "جمع كامل"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "translationese", "quote": "تظهر كقفزات", "fix": "تزيد فجأةً"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "Minor GC", "fix": "جمع الجيل الحديث"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "heap شبه ممتلئ", "fix": "كومة شبه ممتلئة"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "formatting", "quote": "heap", "fix": "كومة"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "Full GC", "fix": "الجمع الكامل"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "heap", "fix": "الكومة"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "GIL", "fix": "القفل العام للمفسّر"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "GC", "fix": "جامع المهملات"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "JFR", "fix": "مسجّل أحداث جافا"}
+{"id": "tech_explain-20", "answer": "baseline", "category": "register", "quote": "heap مناسبًا", "fix": "مناسبًا للكومة"}
+{"id": "tech_explain-20", "answer": "skill", "category": "grammar", "quote": "أي أن التكلفة", "fix": "أي إن التكلفة"}
+{"id": "tech_explain-20", "answer": "skill", "category": "translationese", "quote": "تستهدف 200 ميلي ثانية", "fix": "يسعى الجامع إلى حصرها في 200 ملّي ثانية"}
+{"id": "tech_explain-20", "answer": "skill", "category": "spelling", "quote": "ميلي ثانية", "fix": "ملّي ثانية"}
+{"id": "tech_explain-20", "answer": "skill", "category": "spelling", "quote": "ميلي ثانية", "fix": "ملّي ثانية"}
+{"id": "translate-12", "answer": "baseline", "category": "translationese", "quote": "ويقوم مقدِّم الخدمة بإعادة بيانات العميل أو حذفها", "fix": "ويعيد مقدِّم الخدمة بيانات العميل أو يحذفها"}
+{"id": "translate-12", "answer": "baseline", "category": "translationese", "quote": "خارجة عن إرادته المعقولة", "fix": "لا يستطيع السيطرة عليها بوسائل معقولة"}
+{"id": "translate-12", "answer": "skill", "category": "translationese", "quote": "خارجة عن سيطرته في الحدود المعقولة", "fix": "لا يستطيع السيطرة عليها بوسائل معقولة"}
+{"id": "translate-14", "answer": "skill", "category": "translationese", "quote": "يزيد من صعوبة التوظيف والتوسع عليهم", "fix": "يصعّب عليهم التوظيف والتوسع"}
+{"id": "translate-16", "answer": "baseline", "category": "translationese", "quote": "تم الاحتفاظ بمسودتك", "fix": "احتفظنا بمسودتك"}
+{"id": "translate-16", "answer": "baseline", "category": "grammar", "quote": "المشكلة، سجّل", "fix": "المشكلة، فسجّل"}
+{"id": "translate-16", "answer": "baseline", "category": "translationese", "quote": "قم بترقية خطتك", "fix": "رقِّ خطتك"}
+{"id": "translate-18", "answer": "baseline", "category": "grammar", "quote": "قدر كبير", "fix": "قدر كبيرة"}
